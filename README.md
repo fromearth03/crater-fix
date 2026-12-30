@@ -1,5 +1,7 @@
 # crater-fix
 
+![Craters found by the network on three unseen areas of the Moon](pictures/cover.webp)
+
 Can a spacecraft tell where it is over the Moon by looking at craters?
 
 There is no GPS at the Moon. A lander can compare the craters below it with a crater map, the way a sailor compares a coastline with a chart. This project trains a network to find craters in NASA height data, then uses them to correct a position that is wrong by up to 15 km in each direction. All tests are on ground the network has never seen.
